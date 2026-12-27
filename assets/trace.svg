@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
+<defs>
+  <radialGradient id="mask"><stop stop-color="white"/><stop offset=".6" stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient>
+  <mask id="fade"><rect width="1000" height="560" fill="url(#mask)"/></mask>
+  <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" fill="none" stroke="#9ec4ff" stroke-opacity=".21" stroke-width="1"/></pattern>
+  <linearGradient id="stroke">
+    <stop stop-color="#4583ff"/><stop offset=".45" stop-color="#598aff"/><stop offset="1" stop-color="#5fffe1"/>
+  </linearGradient>
+  <linearGradient id="area" x2="0" y2="1">
+    <stop stop-color="#467fff" stop-opacity=".52"/><stop offset=".88" stop-color="#4663ff" stop-opacity="0"/>
+  </linearGradient>
+  <path id="line" d="M-12 399 26 393 50 404 69 370 82 373 95 347 125 357 148 342 168 314 180 320 202 309 216 286 232 290 251 248 261 256 277 241 296 273 318 267 331 281 349 259 366 273 387 239 401 246 418 215 437 232 454 202 484 254 509 210 525 240 539 218 562 254 587 220 601 236 621 217 650 226 674 201 697 218 714 209 727 237 740 224 753 201 768 212 790 179 811 196 830 149 842 162 857 138 873 166 888 144 911 180 935 169 949 191 978 150 1010 165"/>
+  <filter id="glow" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<g mask="url(#fade)">
+  <rect width="1000" height="560" fill="url(#grid)"/>
+  <path fill="url(#area)" d="M-12 399 26 393 50 404 69 370 82 373 95 347 125 357 148 342 168 314 180 320 202 309 216 286 232 290 251 248 261 256 277 241 296 273 318 267 331 281 349 259 366 273 387 239 401 246 418 215 437 232 454 202 484 254 509 210 525 240 539 218 562 254 587 220 601 236 621 217 650 226 674 201 697 218 714 209 727 237 740 224 753 201 768 212 790 179 811 196 830 149 842 162 857 138 873 166 888 144 911 180 935 169 949 191 978 150 1010 165 V560 H-12Z"/>
+  <g fill="none" stroke="url(#stroke)" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#line" stroke-width="7" filter="url(#glow)" opacity=".58"/>
+    <use href="#line" stroke-width="2.3" opacity=".85"/>
+  </g>
+  <g fill="#9bfff7">
+    <circle cx="830" cy="149" r="12" opacity=".2"/>
+    <circle cx="830" cy="149" r="4.5"/>
+    <circle cx="251" cy="248" r="12" opacity=".22"/>
+    <circle cx="251" cy="248" r="4.5"/>
+  </g>
+</g></svg>

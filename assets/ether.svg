@@ -1,0 +1,21 @@
+<svg viewBox="0 0 100 158" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="ice" x2=".7" y2="1">
+    <stop stop-color="#fff"/><stop offset=".45" stop-color="#b3dbff"/><stop offset="1" stop-color="#4282ed"/>
+  </linearGradient>
+  <linearGradient id="blue" x2=".3" y2="1">
+    <stop stop-color="#b7eaff"/><stop offset=".5" stop-color="#6f8bff"/><stop offset="1" stop-color="#4f37cd"/>
+  </linearGradient>
+  <linearGradient id="glass" x2="1" y2=".3">
+    <stop stop-color="#4680d2"/><stop offset="1" stop-color="#a8fffa"/>
+  </linearGradient>
+</defs>
+<g stroke-linejoin="round" stroke-width=".7">
+  <path d="M49 3 3 80l46-20Z" stroke="#d7fbff" fill="url(#ice)"/>
+  <path d="M49 3 97 80 49 60Z" stroke="#aec9ff" fill="url(#blue)"/>
+  <path d="m3 80 46-20v46Z" fill="url(#glass)" stroke="#b8e9ff"/>
+  <path d="M49 60 97 80l-48 26Z" fill="#283e9a" stroke="#90baff"/>
+  <path d="M4 89 49 116V155Z" stroke="#b6ecff" fill="url(#ice)"/>
+  <path d="M49 116 96 89 49 155Z" stroke="#7babff" fill="url(#blue)"/>
+  <path d="M49 3v103M3 80l46-20 48 20" stroke="#fff" opacity=".6" fill="none"/>
+</g></svg>
