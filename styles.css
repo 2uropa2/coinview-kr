@@ -129,6 +129,13 @@ details p { font-weight: 450; margin: 0 15px 20px 0; line-height: 1.7 }
 .formula p { margin-bottom: 10px }
 .calculator { background: linear-gradient(120deg,#13213b,#101a2d); border: 1px solid #2a3a55; padding: clamp(20px,2.6vw,34px); border-radius: 24px }
 .calc-head, .result, .bar, .support { justify-content: space-between }
+#fx-demo { margin-bottom: 16px; padding-bottom: 18px; border-bottom: 1px solid #344259 }
+#fx-demo h3 { margin: 0 0 5px; font-size: 18px }
+#fx-demo p { font-size: 14px; line-height: 1.6 }
+.rates { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 15px }
+.rates button { min-height: 44px; font-size: 15px; font-weight: 650; background: #1b2b49; border: 1px solid #374969; border-radius: 9px }
+.rates button:hover { background: #27426c }
+.rates [aria-pressed="true"] { background: #153e48; border-color: var(--mint); color: var(--mint) }
 small, #reset, .hint, noscript { color: var(--body); font-size: 14px }
 #reset { gap: 6px; color: #a3c5ff; padding: 3px 0 3px 8px }
 #reset svg { width: 15px }

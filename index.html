@@ -15,6 +15,11 @@
   <meta property="og:description" content="업비트·빗썸 원화 시세와 바이낸스 현물 환산가를 비교하세요. 18개 종목의 김치프리미엄 차트, 거래소별 알림과 무료 김프 계산기를 제공합니다.">
   <meta property="og:url" content="https://2uropa2.github.io/coinview-kr/">
   <meta property="og:image" content="https://2uropa2.github.io/coinview-kr/assets/coinview-feature.png">
+  <meta property="og:image:alt" content="코인뷰에서 업비트와 빗썸의 김치프리미엄을 바이낸스 현물 기준으로 비교하는 예시 차트">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta property="og:site_name" content="CoinView">
+  <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/mark.svg">
   <link rel="apple-touch-icon" href="assets/coinview-icon.png">
@@ -79,6 +84,15 @@
       </details>
     </div>
     <div class="calculator">
+      <div id="fx-demo" hidden>
+        <h3>같은 비트코인 가격, 환율만 바꾸면?</h3>
+        <p>국내 7천만 원, 바이낸스 5만 USDT, 1 USDT당 1달러로 가정한 예시입니다. 아래 환율을 누르면 예시 가격이 적용됩니다.</p>
+        <div class="rates" role="group" aria-label="예시 환율 선택">
+          <button type="button" data-rate="1350">1,350원</button>
+          <button type="button" data-rate="1400">1,400원</button>
+          <button type="button" data-rate="1450">1,450원</button>
+        </div>
+      </div>
       <div class="calc-head"><small>BTC 예시 가격 · 실시간 시세 아님</small>
         <button id="reset" type="button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></svg>초기화</button>
       </div>

@@ -86,8 +86,29 @@ function updateCalculator() {
   byId('premium').classList.toggle('negative', valid && pct < 0);
 }
 fields.forEach(field => field.addEventListener('input', updateCalculator));
-byId('reset').onclick = () => {
-  fields.forEach(field => field.value = field.defaultValue);
+// Promotional links can load just this fixed, illustrative example.
+const demo = byId('fx-demo');
+if (new URLSearchParams(location.search).get('demo') === 'fx') {
+  demo.hidden = false;
+  const rates = demo.querySelectorAll('button[data-rate]');
+  const applyRate = rate => {
+    const example = ['70000000', '50000', rate, '1'];
+    fields.forEach((field, i) => { field.value = example[i]; });
+    rates.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.rate === rate)));
+    updateCalculator();
+  };
+  rates.forEach(button => button.addEventListener('click', () => applyRate(button.dataset.rate)));
+  fields.forEach(field => field.addEventListener('input', () => {
+    rates.forEach(button => button.setAttribute('aria-pressed', 'false'));
+  }));
+  byId('reset').onclick = () => applyRate('1350');
+  applyRate('1350');
+  const language = document.querySelector('.lang');
+  language.href += '?demo=fx#calculator';
+} else {
+  byId('reset').onclick = () => {
+    fields.forEach(field => field.value = field.defaultValue);
+    updateCalculator();
+  };
   updateCalculator();
-};
-updateCalculator();
+}
