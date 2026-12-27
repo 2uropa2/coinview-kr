@@ -135,7 +135,7 @@ small, #reset, .hint, noscript { color: var(--body); font-size: 14px }
 .fields { margin: 20px 0 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 17px }
 label { color: #dce7fa; font-size: 14px; min-width: 0; font-weight: 550 }
 .field { margin-top: 7px; gap: 5px; padding: 0 13px; border-radius: 10px; background: #0a1222; border: 1px solid #30415d }
-.field span { color: var(--sub); font-size: 12px; letter-spacing: .02em }
+.field span { flex: none; white-space: nowrap; color: var(--sub); font-size: 12px; letter-spacing: .02em }
 input { min-width: 0; width: 100%; color: white; height: 48px; font-size: 17px; font-variant-numeric: tabular-nums }
 input:focus-visible { outline: none }
 .field:focus-within { border-color: #719cff; box-shadow: 0 0 0 3px #4167ee45 }
@@ -165,7 +165,7 @@ dialog { padding: 0; background: #0f1b2f; color: white; border: 1px solid #32446
 dialog::backdrop { background: #030711e3; backdrop-filter: blur(9px) }
 html:has(dialog[open]) { overflow: hidden }
 .viewer { padding: 0 16px; width: min(92vw,490px); text-align: center }
-#slide { display: block; width: 100%; height: min(72dvh,calc(96dvh - 124px),154vw); margin: auto; object-fit: contain }
+#slide { display: block; width: 100%; height: auto; max-height: min(72dvh,calc(96dvh - 124px)); margin: auto; object-fit: contain }
 .bar { height: 58px }
 .bar h2 { font-size: 18px }
 .bar button { padding: 9px; color: white; border-radius: 9px; background: #213250 }
@@ -234,9 +234,8 @@ html:has(dialog[open]) { overflow: hidden }
   small, #reset, label, .hint { font-size: 13px }
   .support { flex-direction: column; align-items: flex-start; gap: 20px; padding: 24px }
   .support a { width: 100% }
-  footer { flex-wrap: wrap; gap: 18px; padding: 38px 0 }
-  footer span { margin-left: auto; margin-right: 0 }
-  footer span::after { content: ""; display: block }
+  footer { display: grid; grid-template-columns: auto auto; gap: 18px; padding: 38px 0 }
+  footer span, footer a:last-child { margin: 0; justify-self: end }
 }
 @media (max-width: 374px) {
   .topbar .contact .icon, .lang .icon, .desktop { display: none }
